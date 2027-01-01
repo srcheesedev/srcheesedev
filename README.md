@@ -1,86 +1,57 @@
-<h1 align="center">Hi there 👋 I'm Javier — aka <code><a href="https://github.com/srcheesedev">@srcheesedev</a></code></h1>
+![SrCheese.dev](assets/banner.jpg)
 
-<p align="center">
-  <strong>DevOps Engineer · Keeping Things Running (Mostly)</strong></br>
-  <strong>Destroy Every Version On Production Sever</strong>
-</p>
+# Hola, soy Javier — SrCheese.dev 🧀🤘
 
-<p align="center">
-  <a href="https://linkedin.com/in/javier-argueso-soto"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://www.instagram.com/srcheese.dev"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="https://srcheesedev.github.io/porfolio"><img src="https://img.shields.io/badge/Website-srcheese.dev-black?style=for-the-badge&logo=Firefox&logoColor=white" /></a>
-</p>
+**Divulgación informática con humor ácido y metal. Sin tutoriales eternos, sin humo.**
 
----
+Soy DevOps, me gusta la informática de verdad, el metal y el queso. Aquí cuento lo interesante de la tecnología como un mini podcast: claro, con mala leche cariñosa y con algún riff de fondo.
 
-⚙️ **DevOps Engineer** passionate about open source and automation evangelism.  
-🧀 Building the future one commit at a time — running on coffee, metal, and cheese.  
-📚 Spreading DevOps knowledge with humor and practical tools for everyone.
+<img src="assets/senor-queso.jpg" alt="Señor Queso" width="180" align="right">
 
-## 🚀 What I'm Building
+## 🧀 ¿Quién es Señor Queso?
 
-> **Mission:** Making DevOps accessible through open source tools 🎯
+El Señor Queso es la cara del proyecto. Un señor clásico, con bigote y perilla, gafas redondas y camisa casual. Serio, pero no tanto.
 
-### 🛠️ Open Source Contributions
+Yo no salgo en cámara, al menos al principio. Él sí.
 
-- **Python utilities** — Automation scripts and DevOps tools
-- **Rust binaries** — High-performance CLI tools for infrastructure
-- **Bash modules** — Reusable CI/CD components for every platform
-- **Cross-platform CI/CD modules** — Ready-to-use pipelines for GitLab, GitHub Actions, Jenkins & more
+## 🎙️ ¿Qué es SrCheese.dev?
 
-**Why?** Because automation shouldn't be a privilege. Quality software comes from consistent, repeatable processes — and everyone deserves access to the tools that make it happen.
+Un proyecto de divulgación informática en formato corto:
 
----
+- **Mini podcast en vídeo** — Reels de 60–90 segundos, con voz en off
+- **Humor ácido, sin ser agresivo** — y con guiños al metal
+- **Divulgación, no tutoriales** — alguna cosa se enseña, pero lo importante es entender qué pasa y por qué importa
+- **De vez en cuando, una canción de metal** de un grupo poco conocido, como gancho. Lo importante sigue siendo la informática.
 
-## 🎯 Featured Projects
+## 📅 Cadencia
 
-*In progress — Building awesome OSS tools for the DevOps community!*
+- **2 Reels por semana**, camino de 3
+- **1 carrusel por semana** con las notas del episodio
+- **Stories 3–5 días por semana**
+- **1 publicación en GitHub por episodio**, con las fuentes y las notas
 
----
+## 📺 Episodios
 
-## 🛠️ Tech I’m into
+> Primer episodio en preparación. Aquí irán los episodios con sus fuentes, guion y notas.
 
-```bash
-# Core Stack
-DevOps:     Docker · Kubernetes · Jenkins · GitLab CI · Azure DevOps · GitHub Actions
-Cloud:      GCP · AWS · Azure  
-Languages:  Python · Rust · Bash · Java
-Frontend:   Astro · React · TailwindCSS  
-Philosophy: Automate everything · Fail fast · Learn faster · Laugh harder
-```
+| Episodio | Tema | Fuentes |
+| --- | --- | --- |
+| 01 | Por anunciar | — |
 
----
+## 🛠️ De qué hablo
 
-## 💡 DevOps Philosophy
+- Cómo funciona internet, la nube y la IA por dentro
+- Seguridad, privacidad y errores famosos de la informática
+- DevOps, automatización y herramientas que de verdad se usan
+- Historias de tecnología que merecen ser contadas bien
 
-> "If you're doing it manually twice, you're doing it wrong."
+## 📸 Dónde seguirme
 
-I believe in:
+[![Instagram](https://img.shields.io/badge/Instagram-@srcheese.dev-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/srcheese.dev)
 
-- 🔄 **Automation first** — Humans are for creativity, machines for repetition
-- 🛡️ **Security by design** — Build it secure from day one
-- 📊 **Observability** — You can't improve what you can't measure
-- 🚀 **Continuous improvement** — Small steps, big changes
+📸 **Instagram:** [@srcheese.dev](https://www.instagram.com/srcheese.dev) — aquí salen los episodios
+🐙 **GitHub:** [@srcheesedev](https://github.com/srcheesedev) — aquí están las fuentes, las notas y el material de cada episodio
 
 ---
 
-## 📬 Contact & Community
-
-🌐 **Website:** [srcheese.dev](https://srcheesedev.github.io/porfolio)  
-📸 **Instagram:** [@srcheese.dev](https://www.instagram.com/srcheese.dev) — DevOps tips with humor  
-💼 **LinkedIn:** [Javier Argüeso Soto](https://linkedin.com/in/javier-argueso-soto)  
-🐙 **GitHub:** [@srcheesedev](https://github.com/srcheesedev) — You're already here!
-
----
-
-## 🤝 Let's Connect
-
-Whether you're starting your DevOps journey or you're a seasoned pro, let's share knowledge and build awesome things together.
-
-**Open to:**
-
-- 🔧 Collaboration on OSS projects
-- � Tech talks and community events
-- ☕ Virtual coffee chats about automation
-
-> ⚙️ **Remember:** Every expert was once a beginner. Let's learn, automate, and laugh together! 🧀
+> ⚙️ **Recuerda:** si lo haces manualmente dos veces, lo estás haciendo mal. Y si no lo entiendes, es que nadie te lo ha explicado bien todavía. 🧀
